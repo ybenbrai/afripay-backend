@@ -2,7 +2,7 @@ spring:
   datasource:
     url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5435}/${DB_NAME:afripay}
     username: ${DB_USER:khimya}
-    password: ${DB_PASS:2012}
+    password: ${DB_PASS}
   jpa:
     hibernate:
       ddl-auto: update
